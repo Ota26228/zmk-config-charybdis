@@ -1,0 +1,11 @@
+# GitHub Actions がこの一覧の組み合わせをすべてビルドします
+include:
+  - board: nice_nano//zmk
+    shield: charybdis_left
+  - board: nice_nano//zmk
+    shield: charybdis_right
+    # ZMK Studio（USB経由でキーマップを編集）を右側で有効化
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+  - board: nice_nano//zmk
+    shield: settings_reset
